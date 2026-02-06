@@ -1,0 +1,108 @@
+# Havn Daggry - Helix Theme
+
+"comment" = { fg = "comment" }
+"constant" = { fg = "constant" }
+"constant.numeric" = { fg = "constant" }
+"constant.builtin" = { fg = "constant" }
+"string" = { fg = "string" }
+"character" = { fg = "string" }
+"string.regexp" = { fg = "special" }
+"number" = { fg = "constant" }
+"boolean" = { fg = "constant" }
+"float" = { fg = "constant" }
+
+"function" = { fg = "function" }
+"keyword" = { fg = "keyword" }
+"keyword.control" = { fg = "keyword" }
+"operator" = { fg = "operator" }
+"variable" = { fg = "function" }
+"variable.builtin" = { fg = "special" }
+"label" = { fg = "keyword" }
+"namespace" = { fg = "preproc" }
+
+"type" = { fg = "type" }
+"type.builtin" = { fg = "type" }
+"constructor" = { fg = "function" }
+"special" = { fg = "special" }
+"attribute" = { fg = "preproc" }
+"module" = { fg = "preproc" }
+
+"markup.heading" = { fg = "title", modifiers = ["bold"] }
+"markup.list" = { fg = "operator" }
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.link.url" = { fg = "underlined", modifiers = ["underline"] }
+
+"diff.plus" = { fg = "string" }
+"diff.delta" = { fg = "constant" }
+"diff.minus" = { fg = "error" }
+
+"ui.background" = { fg = "fg", bg = "bg" }
+"ui.background.separator" = { fg = "comment" }
+
+"ui.cursor" = { fg = "cursor_fg", bg = "cursor_bg" }
+"ui.cursor.match" = { fg = "bg", bg = "todo" }
+"ui.cursor.primary" = { fg = "cursor_fg", bg = "cursor_bg" }
+
+"ui.linenr" = { fg = "comment", bg = "bg" }
+"ui.linenr.selected" = { fg = "fg", bg = "bg", modifiers = ["bold"] }
+"ui.gutter" = { bg = "bg" }
+
+"ui.selection" = { bg = "selection" }
+"ui.selection.primary" = { bg = "selection" }
+"ui.cursorline.primary" = { bg = "selection" }
+
+"ui.statusline" = { fg = "fg", bg = "comment" }
+"ui.statusline.inactive" = { fg = "comment", bg = "bg" }
+"ui.statusline.normal" = { fg = "bg", bg = "function", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "bg", bg = "string", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "bg", bg = "constant", modifiers = ["bold"] }
+
+"ui.bufferline" = { fg = "comment", bg = "bg" }
+"ui.bufferline.active" = { fg = "fg", bg = "selection", modifiers = ["bold"] }
+
+"ui.text" = { fg = "fg" }
+"ui.text.focus" = { fg = "fg" }
+"ui.help" = { fg = "fg", bg = "bg" }
+"ui.window" = { fg = "comment" }
+"ui.menu" = { fg = "fg", bg = "comment" }
+"ui.menu.selected" = { fg = "bg", bg = "selection" }
+"ui.popup" = { fg = "fg", bg = "comment" }
+
+"ui.virtual.indent-guide" = { fg = "selection" }
+"ui.virtual.whitespace" = { fg = "selection" }
+
+"diagnostic.error" = { underline = { color = "error", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "constant", style = "curl" } }
+"diagnostic.info" = { underline = { color = "function", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "string", style = "curl" } }
+
+"error" = { fg = "error" }
+"warning" = { fg = "constant" }
+"info" = { fg = "function" }
+"hint" = { fg = "string" }
+
+[palette]
+# Base UI
+bg = "#f8f9fb"
+fg = "#3b4a7a"
+comment = "#1f2842"
+selection = "#cfe9dd"
+cursor_bg = "#226c4f"
+cursor_fg = "#d6dbeb"
+
+# Syntax
+constant = "#be6b00"  # Orange/Brown (Numbers, Bools)
+string = "#577159"    # Muted Green
+function = "#3a577d"  # Blue
+keyword = "#cc4a35"   # Red/Orange (Statements)
+preproc = "#7d7396"   # Purple/Grey
+type = "#719679"      # Sage Green
+special = "#aa869d"   # Pinkish
+operator = "#b0b5c5"  # Light Grey
+underlined = "#6089c0"
+title = "#7c5c97"
+
+# Alerts
+error = "#985248"     # Red
+todo = "#f1a527"      # Yellow/Orange (Search, Todo)

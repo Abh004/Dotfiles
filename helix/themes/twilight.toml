@@ -1,0 +1,103 @@
+# Cosec Twilight - Helix Theme
+
+"comment" = { fg = "comment", modifiers = ["italic"] }
+"constant" = { fg = "orange" }
+"boolean" = { fg = "orange" }
+"function" = { fg = "purple" }
+"keyword" = { fg = "gold", modifiers = ["bold", "italic"] }
+"operator" = { fg = "gold_dim" }
+"punctuation" = { fg = "fg_dim" }
+"string" = { fg = "green" }
+"string.regexp" = { fg = "green" }
+"tag" = { fg = "orange" }
+"type" = { fg = "yellow", modifiers = ["italic"] }
+"variable" = { fg = "fg_dim" }
+"variable.parameter" = { fg = "orange" }
+"label" = { fg = "gold" }
+"constructor" = { fg = "purple" }
+"attribute" = { fg = "fg_dim" }
+"special" = { fg = "grey_light" }
+
+"diff.plus" = { bg = "diff_add_bg", fg = "white" }
+"diff.delta" = { bg = "diff_change_bg", fg = "white" }
+"diff.minus" = { bg = "diff_del_bg", fg = "diff_del_fg" }
+
+"ui.cursor" = { bg = "white", fg = "black" }
+"ui.cursor.match" = { bg = "gold", fg = "black" }
+"ui.cursor.primary" = { bg = "white", fg = "black" }
+
+"ui.linenr" = { fg = "grey_ui", bg = "black" }
+"ui.linenr.selected" = { fg = "white", bg = "black", modifiers = ["bold"] }
+"ui.gutter" = { bg = "black" }
+
+"ui.background" = { fg = "white", bg = "black" }
+"ui.background.separator" = { fg = "ui_border" }
+"ui.help" = { fg = "white", bg = "ui_bg" }
+"ui.menu" = { fg = "fg_dim", bg = "ui_bg" }
+"ui.menu.selected" = { fg = "white", bg = "ui_bg", modifiers = ["bold"] }
+"ui.popup" = { fg = "white", bg = "ui_bg" }
+"ui.window" = { fg = "ui_border" }
+
+"ui.selection" = { bg = "selection" }
+"ui.selection.primary" = { bg = "selection" }
+"ui.cursorline.primary" = { bg = "ui_cursorline" }
+
+"ui.statusline" = { fg = "white", bg = "status_bg" }
+"ui.statusline.inactive" = { fg = "grey_ui", bg = "black" }
+"ui.statusline.normal" = { bg = "purple", fg = "black", modifiers = ["bold"] }
+"ui.statusline.insert" = { bg = "green", fg = "black", modifiers = ["bold"] }
+"ui.statusline.select" = { bg = "orange", fg = "black", modifiers = ["bold"] }
+"ui.statusline.separator" = { fg = "grey_ui" }
+
+"ui.bufferline" = { fg = "grey_ui", bg = "black" }
+"ui.bufferline.active" = { fg = "white", bg = "ui_bg", modifiers = ["bold"] }
+
+"ui.text" = { fg = "white" }
+"ui.text.focus" = { fg = "white" }
+"ui.text.search" = { bg = "search_bg", modifiers = ["bold", "italic"] }
+
+"ui.virtual.indent-guide" = { fg = "grey_dark" }
+"ui.virtual.whitespace" = { fg = "grey_dark" }
+
+"diagnostic.error" = { underline = { color = "red", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "red", style = "curl" } }
+"diagnostic.info" = { underline = { color = "purple", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "fg_dim", style = "curl" } }
+
+"error" = { fg = "red", modifiers = ["bold"] }
+"warning" = { fg = "red", modifiers = ["bold", "italic"] }
+"info" = { fg = "purple" }
+"hint" = { fg = "fg_dim" }
+
+[palette]
+# Base Colors (extracted from Normal, LineNr, Visual, etc.)
+black = "#121212"
+white = "#FFFEDB"
+grey_ui = "#474A4D"
+grey_dark = "#303030"
+grey_light = "#5E5E5E"
+comment = "#333638"
+
+# UI Specific
+selection = "#454545"
+ui_bg = "#303030"
+ui_border = "#303030"
+ui_cursorline = "#262626"
+status_bg = "#34383C"
+search_bg = "#5F5958"
+
+# Syntax Colors
+red = "#BE7B6A"
+orange = "#D08458"
+green = "#A2A970"
+yellow = "#E3D896"
+purple = "#AA9AAC"
+gold = "#CEB67E"
+gold_dim = "#DEBF7C"
+fg_dim = "#8B9698"
+
+# Diff Colors
+diff_add_bg = "#2B3328"
+diff_change_bg = "#262636"
+diff_del_bg = "#42242B"
+diff_del_fg = "#C34143"

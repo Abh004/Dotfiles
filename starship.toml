@@ -1,0 +1,35 @@
+# ~/.config/starship.toml
+
+[conda]
+format = '[$symbol$environment ](dimmed green)'
+ignore_base = true
+
+[directory]
+format = "[$path ]($style)"
+
+[git_branch]
+format = '[$symbol$branch(:$remote_branch) ]($style)'
+symbol = "  "
+
+[git_status]
+format = '[$all_status ]($style)'
+
+[git_metrics]
+format = "([+$added ]($added_style ))[]($added_style )"
+disabled = false
+
+[hg_branch]
+format = "[$symbol$branch ]($style)"
+symbol = " "
+
+[cmd_duration]
+format = "[󱑍 $duration ]($style)"
+
+[character]
+success_symbol = '[➜](bold green)'
+error_symbol = '[✗](#E84D44)'
+
+[time]
+disabled = true
+time_format = "%R" # Hour:Minute Format
+format = '[󱑍 $time]($style)'

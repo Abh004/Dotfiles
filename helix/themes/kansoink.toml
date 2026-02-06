@@ -1,0 +1,90 @@
+# Kanso Ink - Helix Theme
+"comment" = { fg = "grey", modifiers = ["italic"] }
+"constant" = { fg = "constant" }
+"boolean" = { fg = "constant" }
+"function" = { fg = "blue" }
+"keyword" = { fg = "keyword", modifiers = ["italic"] }
+"operator" = { fg = "punctuation" }
+"punctuation" = { fg = "punctuation" }
+"string" = { fg = "green" }
+"string.regexp" = { fg = "green" }
+"tag" = { fg = "orange" }
+"type" = { fg = "cyan" }
+"variable" = { fg = "white" }
+"variable.parameter" = { fg = "orange" }
+"label" = { fg = "white" }
+"constructor" = { fg = "dim_blue" }
+"attribute" = { fg = "keyword" }
+
+"diff.plus" = { fg = "green" }
+"diff.delta" = { fg = "modified" }
+"diff.minus" = { fg = "red" }
+
+"ui.cursor" = { bg = "white", fg = "black" }
+"ui.cursor.match" = { bg = "search_match" } 
+"ui.cursor.primary" = { bg = "white", fg = "black" }
+
+"ui.linenr" = { fg = "grey", bg = "black" }
+"ui.linenr.selected" = { fg = "white", bg = "black" }
+"ui.gutter" = { bg = "black" }
+
+"ui.background" = { fg = "white", bg = "black" }
+"ui.background.separator" = { fg = "element_bg" }
+"ui.help" = { fg = "white", bg = "element_bg" }
+"ui.menu" = { fg = "white", bg = "element_bg" }
+"ui.menu.selected" = { bg = "selection" }
+"ui.popup" = { fg = "white", bg = "element_bg" }
+"ui.window" = { fg = "element_bg" }
+
+"ui.selection" = { bg = "selection" }
+"ui.selection.primary" = { bg = "selection", modifiers = ["bold"] }
+"ui.cursorline.primary" = { bg = "selection" }
+
+"ui.statusline" = { fg = "white", bg = "element_bg" }
+"ui.statusline.inactive" = { fg = "grey", bg = "element_bg" }
+"ui.statusline.normal" = { bg = "blue", fg = "black", modifiers = ["bold"] }
+"ui.statusline.insert" = { bg = "magenta", fg = "black", modifiers = ["bold"] }
+"ui.statusline.select" = { bg = "orange", fg = "black", modifiers = ["bold"] }
+"ui.statusline.separator" = { fg = "grey", modifiers = ["bold"] }
+
+"ui.bufferline" = { fg = "white", bg = "black" }
+"ui.bufferline.active" = { fg = "white", bg = "element_bg", modifiers = ["bold"] }
+
+
+"ui.text" = { fg = "white" }
+"ui.text.focus" = { fg = "white" }
+
+"ui.virtual.indent-guide" = { fg = "grey" }
+"ui.virtual.whitespace" = { fg = "element_bg" }
+ 
+"diagnostic.error" = { underline = { color = "red", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "orange", style = "curl" } }
+"diagnostic.info" = { underline = { color = "dim_blue", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "blue", style = "curl" } }
+
+"error" = { fg = "red" }
+"warning" = { fg = "orange" }
+"info" = { fg = "dim_blue" }
+"hint" = { fg = "blue" }
+
+[palette]
+# Base UI Colors
+black = "#14171d"
+element_bg = "#22262D"
+selection = "#393B44"
+white = "#c5c9c7"
+grey = "#75797f"
+search_match = "#536269"
+
+# Syntax Colors
+red = "#c4746e"
+orange = "#c4b28a"
+green = "#8a9a7b"
+blue = "#8ba4b0"
+cyan = "#8ea4a2"
+magenta = "#a292a3"
+constant = "#B6927B"
+keyword = "#8992A7"
+punctuation = "#9E9B93"
+dim_blue = "#949fb5"
+modified = "#dca561"

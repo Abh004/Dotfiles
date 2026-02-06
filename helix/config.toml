@@ -1,0 +1,41 @@
+theme = "Mellow"
+
+[editor]
+mouse = true
+color-modes = true
+popup-border = "all"
+auto-pairs = true
+bufferline = "always"
+
+[editor.lsp]
+display-inlay-hints = true
+display-messages = true
+inlay-hints-length-limit = 10
+
+# # Editor filepicker settings
+[editor.file-picker]
+hidden = false
+# welcome-screen = false
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[editor.statusline]
+left = ["mode", "spinner"]
+center = ["file-name"]
+right = ["diagnostics", "separator", "position", "separator", "file-type"]
+separator = "│"
+mode.normal = "N"
+mode.insert = "I"
+mode.select = "S"
+diagnostics = ["warning", "error"]
+workspace-diagnostics = ["warning", "error"]
+
+[editor.indent-guides]
+render = true
+character = "|" # Some characters that work well: "▏", "┆", "┊", "⸽"
+skip-levels = 1
+
+

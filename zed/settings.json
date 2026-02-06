@@ -1,0 +1,100 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "toolbar": {
+    "agent_review": false,
+    "selections_menu": false,
+    "breadcrumbs": false,
+    "quick_actions": false
+  },
+  "scrollbar": {
+    "search_results": true
+  },
+  "search": {
+    "button": true
+  },
+  "disable_ai": true,
+  "terminal": {
+    "cursor_shape": "bar",
+    "shell": "system"
+  },
+  "project_panel": {
+    "button": true
+  },
+  "use_system_window_tabs": false,
+  "bottom_dock_layout": "contained",
+  "preview_tabs": {
+    "enabled": true
+  },
+  "tabs": {
+    "close_position": "left",
+    "file_icons": true,
+    "git_status": true
+  },
+  "tab_bar": {
+    "show": true
+  },
+  "title_bar": {
+    "show_onboarding_banner": false,
+    "show_user_picture": true,
+    "show_menus": true,
+    "show_branch_icon": true
+  },
+  "relative_line_numbers": "enabled",
+  "vim_mode": false,
+  "ui_font_family": ".SystemUIFont",
+  "buffer_line_height": "standard",
+  "icon_theme": "Zed (Default)",
+  "base_keymap": "VSCode",
+  "status_bar": {
+    "cursor_position_button": true,
+    "experimental.show": false
+  },
+  "minimap": {
+    "show": "never"
+  },
+  "cursor_blink": true,
+  "buffer_font_family": "Google Sans Code",
+  "ui_font_size": 16,
+  "buffer_font_size": 15.0,
+  "theme": {
+    "mode": "system",
+    "light": "Github Light",
+    "dark": "Mellow"
+  }
+  /*
+  "experimental.theme_overrides": {
+    "background.appearance": "blurred",
+    "background": "#09090bBB",
+    "panel.background": "#00000000",
+    "editor.background": "#00000000",
+    "tab_bar.background": "#00000000",
+    "terminal.background": "#00000000",
+    "toolbar.background": "#00000000",
+    "tab.inactive_background": "#00000000",
+    "tab.active_background": "#3f3f4650",
+    "border": "#00000000",
+    "status_bar.background": "#09090bBB",
+    "title_bar.background": "#09090bBB",
+    "border.variant": "#00000000",
+    "scrollbar.track.background": "#52525b20",
+    "scrollbar.track.border": "#00000000",
+    "scrollbar.thumb.background": "#52525b30",
+    "scrollbar.thumb.border": "#00000000",
+    "elevated_surface.background": "#90",
+    "surface.background": "#90",
+    "editor.active_line_number": "#ffffffcc",
+    "editor.gutter.background": "#00000000",
+    "editor.indent_guide": "#ffffff30",
+    "editor.indent_guide_active": "#ffffff80",
+    "editor.line_number": "#ffffff80",
+    "editor.active_line.background": "#3f3f4640"
+  }
+  */
+}
