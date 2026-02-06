@@ -1,4 +1,7 @@
 .DS_Store
-.git/ .mypy_cache/
-opencode/ github-copilot/
-*.log .python-version
+.git/
+.mypy_cache/
+opencode/
+github-copilot/apps.json
+*.log
+.python-version
